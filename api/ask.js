@@ -71,7 +71,7 @@ async function salvaTicket(brand, negozio, categoria, colore, messaggio, rispost
    ========================================================================== */
 // Cambiare questo numero quando si cambiano le regole dell'AI: le risposte
 // salvate con le regole vecchie non valgono piu' e si riscrivono.
-const REGOLE_RISPOSTE = 2;
+const REGOLE_RISPOSTE = 3;
 let memoriaPronta = false;
 async function preparaMemoria() {
   if (memoriaPronta) return;
